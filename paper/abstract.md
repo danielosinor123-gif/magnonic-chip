@@ -21,7 +21,8 @@ This preserves magnonics' energy advantage and makes readout inherently **parall
 ## Attachments with this abstract
 Mask-layout image · spin-wave simulation figure
 
-Full design document, GDSII layout, and simulation results are available on request.
+Full design document, GDSII layout, code and simulation results:
+https://github.com/danielosinor123-gif/magnonic-chip
 
 ## Ask
 Lab time (Kerr microscope + film deposition) to first validate the **reflective patch array** on a YIG film, then transfer to an AFM film — or a competition/REU slot to fabricate and measure the first AFM magnonic readout chip.
