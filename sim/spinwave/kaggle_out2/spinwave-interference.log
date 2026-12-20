@@ -1,0 +1,66 @@
+[{"stream_name":"stderr","time":9.569120933,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.56926482,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.569278317,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.569281991,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.37890993,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.378962661,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.378967448,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.378970552,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":22.436898119,"data":"backend: cupy GPU\n"}
+,{"stream_name":"stderr","time":23.965265468,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":23.966003495,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":23.96602037,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":23.96602738,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.96603287,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":23.966038193,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":23.966043111,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":23.966047169,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":23.966051458,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":23.966055284,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":23.966059178,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":23.96606319,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":23.966069404,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":23.966077967,"data":"CUDARuntimeError                          Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":23.96608095,"data":"/tmp/ipykernel_16/2039049848.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":23.966083818,"data":"     26 \n"}
+,{"stream_name":"stderr","time":23.966086451,"data":"     27 ymid = NY//2\n"}
+,{"stream_name":"stderr","time":23.966089164,"data":"---\u003e 28 ant1 = xp.zeros((NY,NX)); ant1[ymid-3:ymid+3, 6:16] = 1.0\n"}
+,{"stream_name":"stderr","time":23.966092109999998,"data":"     29 ant2 = xp.zeros((NY,NX)); ant2[ymid-3:ymid+3, NX-16:NX-6] = 1.0\n"}
+,{"stream_name":"stderr","time":23.966094787,"data":"     30 phi = np.pi\n"}
+,{"stream_name":"stderr","time":23.966097419,"data":"\n"}
+,{"stream_name":"stderr","time":23.966145451,"data":"/usr/local/lib/python3.13/dist-packages/cupy/_creation/basic.py in zeros(shape, dtype, order)\n"}
+,{"stream_name":"stderr","time":23.966155561,"data":"    250 \n"}
+,{"stream_name":"stderr","time":23.966159605,"data":"    251     \"\"\"\n"}
+,{"stream_name":"stderr","time":23.96616363,"data":"--\u003e 252     a = cupy.ndarray(shape, dtype, order=order)\n"}
+,{"stream_name":"stderr","time":23.966167791,"data":"    253     a.data.memset_async(0, a.nbytes)\n"}
+,{"stream_name":"stderr","time":23.966171758,"data":"    254     return a\n"}
+,{"stream_name":"stderr","time":23.966175587,"data":"\n"}
+,{"stream_name":"stderr","time":23.966179277,"data":"cupy/_core/core.pyx in cupy._core.core.ndarray.__new__()\n"}
+,{"stream_name":"stderr","time":23.96618319,"data":"\n"}
+,{"stream_name":"stderr","time":23.96618683,"data":"cupy/_core/core.pyx in cupy._core.core._ndarray_base._init()\n"}
+,{"stream_name":"stderr","time":23.966190736,"data":"\n"}
+,{"stream_name":"stderr","time":23.966196454,"data":"cupy/cuda/memory.pyx in cupy.cuda.memory.alloc()\n"}
+,{"stream_name":"stderr","time":23.966204856,"data":"\n"}
+,{"stream_name":"stderr","time":23.966207679,"data":"cupy/cuda/memory.pyx in cupy.cuda.memory.MemoryPool.malloc()\n"}
+,{"stream_name":"stderr","time":23.96621035,"data":"\n"}
+,{"stream_name":"stderr","time":23.966214061,"data":"cupy/cuda/memory.pyx in cupy.cuda.memory.MemoryPool.malloc()\n"}
+,{"stream_name":"stderr","time":23.966233711,"data":"\n"}
+,{"stream_name":"stderr","time":23.966238964,"data":"cupy/cuda/memory.pxd in cupy.cuda.memory.MemoryPool.device_pool()\n"}
+,{"stream_name":"stderr","time":23.966243561,"data":"\n"}
+,{"stream_name":"stderr","time":23.966247306,"data":"cupy/cuda/memory.pyx in cupy.cuda.memory.MemoryPool._ensure_pools_and_return_device_pool()\n"}
+,{"stream_name":"stderr","time":23.96625204,"data":"\n"}
+,{"stream_name":"stderr","time":23.966257493,"data":"cupy_backends/cuda/api/runtime.pyx in cupy_backends.cuda.api.runtime.getDeviceCount()\n"}
+,{"stream_name":"stderr","time":23.966261535,"data":"\n"}
+,{"stream_name":"stderr","time":23.966265273,"data":"cupy_backends/cuda/api/runtime.pyx in cupy_backends.cuda.api.runtime.check_status()\n"}
+,{"stream_name":"stderr","time":23.966269287,"data":"\n"}
+,{"stream_name":"stderr","time":23.96627302,"data":"CUDARuntimeError: cudaErrorInsufficientDriver: CUDA driver version is insufficient for CUDA runtime version\n"}
+,{"stream_name":"stderr","time":23.966277199,"data":"\n"}
+,{"stream_name":"stderr","time":26.974703261,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26.97474385,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":27.157230915,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":27.157278733,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":28.064161935,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":28.154071511,"data":"[NbConvertApp] Writing 10674 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":31.575556007,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":32.221625083,"data":"[NbConvertApp] Writing 299518 bytes to __results__.html\n"}
+]

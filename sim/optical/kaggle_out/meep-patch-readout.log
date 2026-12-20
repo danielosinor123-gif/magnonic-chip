@@ -1,0 +1,31 @@
+[{"stream_name":"stderr","time":9.850962029,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.851056227,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.851061002,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.851063934999999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.739554222,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.739632151,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.739640764,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.739645855,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.042409596,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":18.553347083,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":18.86004982,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":21.667754073,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":22.178641523,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":22.485602984,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":22.842736491,"data":"  Building wheel for gitapi (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":23.199696535,"data":"  Building wheel for hgapi (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":24.892205004,"data":"Writing patch_readout.py\n"}
+,{"stream_name":"stdout","time":25.171309607,"data":"Traceback (most recent call last):\r\n"}
+,{"stream_name":"stdout","time":25.171344033,"data":"  File \u001b[35m\"/kaggle/working/patch_readout.py\"\u001b[0m, line \u001b[35m20\u001b[0m, in \u001b[35m\u003cmodule\u003e\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":25.171351942,"data":"    cell = \u001b[1;31mmp.CellSize\u001b[0m(sx, sy, pml_layers=[mp.PML(dpml)])\r\n"}
+,{"stream_name":"stdout","time":25.171356681,"data":"           \u001b[1;31m^^^^^^^^^^^\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":25.171360887,"data":"\u001b[1;35mAttributeError\u001b[0m: \u001b[35mmodule 'meep' has no attribute 'CellSize'\u001b[0m\r\n"}
+,{"stream_name":"stderr","time":28.694332778,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.694372698,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.908932208,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.909006697,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":29.898900254,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":30.001868637,"data":"[NbConvertApp] Writing 7917 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":33.406157196,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":34.062117355,"data":"[NbConvertApp] Writing 286922 bytes to __results__.html\n"}
+]

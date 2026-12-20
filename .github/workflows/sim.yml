@@ -1,0 +1,37 @@
+name: sim
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Optical link budget
+        run: python sim/optical/kerr_estimate.py
+
+      - name: Thin-film Kerr contrast
+        run: python sim/optical/patch_readout.py
+
+      - name: Spin-wave interference (2D LLG)
+        run: python sim/spinwave/llg_interference.py
+
+      - name: Upload simulation figure
+        uses: actions/upload-artifact@v4
+        with:
+          name: sim-figures
+          path: llg_demo.png
+          if-no-files-found: error

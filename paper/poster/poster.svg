@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1440" width="1080" height="1440" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1080" height="1440" fill="#ffffff"/>
+  <!-- title bar -->
+  <rect x="0" y="0" width="1080" height="150" fill="#1a365d"/>
+  <text x="540" y="70" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">Wave-Domain Computing with Reflective Optical Readout</text>
+  <text x="540" y="110" text-anchor="middle" font-size="22" fill="#bee3f8">An antiferromagnetic magnonic chip — read the wave with light, not electrons</text>
+  <text x="540" y="138" text-anchor="middle" font-size="15" fill="#90cdf4">[Your name] · [email] · seeking lab collaboration / competition entry</text>
+
+  <!-- left column -->
+  <rect x="30" y="170" width="500" height="210" fill="#f7fafc" stroke="#cbd5e0"/>
+  <text x="50" y="200" font-size="22" font-weight="bold" fill="#1a365d">1 · Problem</text>
+  <text x="50" y="230" font-size="14" fill="#2d3748">Magnonic chips compute with spin waves (no charge motion, no Joule heat),</text>
+  <text x="50" y="252" font-size="14" fill="#2d3748">but at the output the wave is converted to electrons — lossy, power-hungry.</text>
+  <text x="50" y="274" font-size="14" fill="#2d3748">That transduction cancels the energy advantage.</text>
+  <text x="50" y="308" font-size="15" font-weight="bold" fill="#c53030">Fix: never convert the wave to electrons to read it.</text>
+  <text x="50" y="332" font-size="14" fill="#2d3748">Read the wave optically, by reflection, patch by patch.</text>
+
+  <rect x="30" y="395" width="500" height="330" fill="#f7fafc" stroke="#cbd5e0"/>
+  <text x="50" y="425" font-size="22" font-weight="bold" fill="#1a365d">2 · Key idea</text>
+  <image xlink:href="../../block-diagram.svg" href="../../block-diagram.svg" x="50" y="440" width="460" height="270" preserveAspectRatio="xMidYMid meet"/>
+
+  <rect x="30" y="740" width="500" height="330" fill="#f7fafc" stroke="#cbd5e0"/>
+  <text x="50" y="770" font-size="22" font-weight="bold" fill="#1a365d">3 · How it works</text>
+  <text x="50" y="800" font-size="14" fill="#2d3748">• AFM film = interaction space; THz spin waves in waveguides</text>
+  <text x="50" y="824" font-size="14" fill="#2d3748">  interfere (interferometer + phase shifter) = the logic</text>
+  <text x="50" y="848" font-size="14" fill="#2d3748">• AFM ≈ zero stray field → dense packing, THz speed</text>
+  <text x="50" y="880" font-size="14" fill="#2d3748">• Patch array: probe light reflects off each patch; Kerr /</text>
+  <text x="50" y="904" font-size="14" fill="#2d3748">  Néel birefringence encodes the local wave state → one value</text>
+  <text x="50" y="928" font-size="14" fill="#2d3748">• Camera / photodiodes read ALL patches at once → [v1…vN]</text>
+  <text x="50" y="962" font-size="14" font-weight="bold" fill="#2e7d32">No magnon→electron conversion inside the chip (optical boundary).</text>
+
+  <!-- right column -->
+  <rect x="550" y="170" width="500" height="400" fill="#f7fafc" stroke="#cbd5e0"/>
+  <text x="570" y="200" font-size="22" font-weight="bold" fill="#1a365d">4 · Results (simulation)</text>
+  <image xlink:href="../../sim/spinwave/llg_demo.png" href="../../sim/spinwave/llg_demo.png" x="570" y="215" width="230" height="180" preserveAspectRatio="xMidYMid meet"/>
+  <image xlink:href="../../sim/spinwave/kaggle_out_v2/llg_demo_kaggle.png" href="../../sim/spinwave/kaggle_out_v2/llg_demo_kaggle.png" x="810" y="215" width="230" height="180" preserveAspectRatio="xMidYMid meet"/>
+  <text x="570" y="415" font-size="13" fill="#2d3748">Standing spin wave → patches read distinct signed values</text>
+  <text x="570" y="435" font-size="13" fill="#2d3748">(Kaggle GPU run): +0.72, +0.09, −0.21, +0.09, +1.00, −0.11, +0.83, −0.47 …</text>
+  <text x="570" y="465" font-size="14" font-weight="bold" fill="#b7791f">Optical readout: Kerr dR/R ≈ 2.1×10⁻² (flips with m_z)</text>
+  <text x="570" y="488" font-size="14" fill="#2d3748">FM-reader patch SNR ≈ 600 · pure AFM Néel ≈ 87× weaker → FM reader for PoC</text>
+
+  <rect x="550" y="585" width="500" height="300" fill="#f7fafc" stroke="#cbd5e0"/>
+  <text x="570" y="615" font-size="22" font-weight="bold" fill="#1a365d">5 · Mask layout (KLayout/GDSII)</text>
+  <image xlink:href="../../layout/magnonic_chip_v2.svg" href="../../layout/magnonic_chip_v2.svg" x="570" y="625" width="460" height="240" preserveAspectRatio="xMidYMid meet"/>
+  <text x="570" y="875" font-size="13" fill="#2d3748">400×120 µm · 16 patches, pitch ≈ λ/2 · interferometer + phase shifter · DRC PASS</text>
+
+  <rect x="30" y="1085" width="1020" height="160" fill="#f0fff4" stroke="#9ae6b4"/>
+  <text x="50" y="1115" font-size="22" font-weight="bold" fill="#22543d">6 · Why it matters &amp; Plan / Ask</text>
+  <text x="50" y="1145" font-size="14" fill="#2d3748">Keeps magnonics' energy advantage (no lossy output transducer); readout is parallel — all patches at once → sensing, one-shot vector/pattern tasks.</text>
+  <text x="50" y="1170" font-size="14" fill="#2d3748">Plan: simulate (done) → YIG Kerr PoC in a lab → transfer to AFM → fabricate.</text>
+  <text x="50" y="1200" font-size="15" font-weight="bold" fill="#22543d">Ask: lab time (Kerr microscope + deposition) or a competition / REU slot to build the first AFM magnonic readout chip.</text>
+
+  <text x="540" y="1290" text-anchor="middle" font-size="13" fill="#718096">References: see refs/literature.md — AFM magnonics · Néel-vector optical readout · THz excitation · transducer losses</text>
+  <text x="540" y="1320" text-anchor="middle" font-size="12" fill="#a0aec0">Artifacts: design-doc.md · block-diagram.svg · layout/magnonic_chip_v2.gds · sim/RESULTS.md</text>
+  <text x="540" y="1420" text-anchor="middle" font-size="12" fill="#a0aec0">m</text>
+</svg>

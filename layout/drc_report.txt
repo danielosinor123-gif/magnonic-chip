@@ -1,0 +1,9 @@
+DRC-style report — magnonic_chip_v2 (units um)
+[PASS] min feature: waveguide width: value=3.000, limit=1.000
+[PASS] min feature: patch size: value=3.000, limit=1.000
+[PASS] min spacing: patch pitch - patch: value=3.250, limit=1.000
+[PASS] min spacing: arm separation - width: value=37.000, limit=1.000
+[PASS] patches centered on waveguide: value=0.000, limit=0.000
+[PASS] patch count: value=16.000, limit=16.000
+[PASS] optical window covers patches: value=1.000, limit=1.000
+patch pitch = 6.250 um (target ~ lambda_sw/2 from Phase-1 sim)

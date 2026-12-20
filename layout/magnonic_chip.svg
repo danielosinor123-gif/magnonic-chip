@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="520" viewBox="0 0 1240 520" font-family="Arial">
+<rect width="1240" height="520" fill="white"/>
+<text x="620.0" y="8.0" font-size="14" fill="#1a202c" text-anchor="middle" font-family="Arial" font-weight=bold>AFM magnonic chip — mask layout (um)</text>
+<rect x="20.0" y="20.0" width="1200.0" height="480.0" fill="#f0fbf4" stroke="#f0fbf4" stroke-width="1.5" />
+<rect x="80.0" y="245.0" width="270.0" height="30.0" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.5" fill-opacity="0.25"/>
+<rect x="350.0" y="317.0" width="390.0" height="30.0" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.5" fill-opacity="0.25"/>
+<rect x="350.0" y="173.0" width="390.0" height="30.0" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.5" fill-opacity="0.25"/>
+<rect x="908.0" y="245.0" width="288.0" height="30.0" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.5" fill-opacity="0.25"/>
+<rect x="44.0" y="212.0" width="30.0" height="96.0" fill="#2b6cb0" stroke="#2b6cb0" stroke-width="1.5" fill-opacity="0.5"/>
+<rect x="914.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<rect x="950.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<rect x="986.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<rect x="1022.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<rect x="1058.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<rect x="1094.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<rect x="1130.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<rect x="1166.0" y="248.0" width="24.0" height="24.0" fill="#d69e2e" stroke="#d69e2e" stroke-width="1.5" fill-opacity="0.6"/>
+<text x="59.0" y="194.0" font-size="8" fill="#2b6cb0" text-anchor="middle" font-family="Arial" >input antenna</text>
+<text x="200.0" y="92.0" font-size="9" fill="#2e7d32" text-anchor="middle" font-family="Arial" >AFM film</text>
+<text x="215.0" y="299.0" font-size="8" fill="#2e7d32" text-anchor="middle" font-family="Arial" >waveguide</text>
+<text x="545.0" y="371.0" font-size="8" fill="#2e7d32" text-anchor="middle" font-family="Arial" >arm 1</text>
+<text x="545.0" y="161.0" font-size="8" fill="#2e7d32" text-anchor="middle" font-family="Arial" >arm 2</text>
+<text x="545.0" y="140.0" font-size="8" fill="#4a5568" text-anchor="middle" font-family="Arial" >interferometer (split/recombine)</text>
+<text x="1052.0" y="332.0" font-size="8" fill="#b7791f" text-anchor="middle" font-family="Arial" >readout patches P1..P8</text>
+<text x="620.0" y="476.0" font-size="8" fill="#718096" text-anchor="middle" font-family="Arial" >probe light / camera above</text>
+</svg>

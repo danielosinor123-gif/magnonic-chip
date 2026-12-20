@@ -1,0 +1,27 @@
+[{"stream_name":"stderr","time":10.32113781,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.321195187,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.321202243,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.321206304,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.154121048,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.154160455,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.154166474,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.154181711,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.817610752,"data":"backend: numpy CPU (cupy unavailable)\n"}
+,{"stream_name":"stdout","time":32.062640672,"data":"P1: +0.717  ######################\n"}
+,{"stream_name":"stdout","time":32.062679521,"data":"P2: +0.094  ###\n"}
+,{"stream_name":"stdout","time":32.062684435,"data":"P3: -0.206  ######(-)\n"}
+,{"stream_name":"stdout","time":32.062688375,"data":"P4: +0.085  ###\n"}
+,{"stream_name":"stdout","time":32.062692427,"data":"P5: +1.000  ##############################\n"}
+,{"stream_name":"stdout","time":32.062696502,"data":"P6: -0.107  ###(-)\n"}
+,{"stream_name":"stdout","time":32.062700305,"data":"P7: +0.831  #########################\n"}
+,{"stream_name":"stdout","time":32.062704205,"data":"P8: -0.466  ##############(-)\n"}
+,{"stream_name":"stdout","time":32.283874209,"data":"saved llg_demo_kaggle.png\n"}
+,{"stream_name":"stderr","time":35.752053458,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":35.752087533,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":35.960948151,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":35.960986158,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":36.887892752,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":36.979598253,"data":"[NbConvertApp] Writing 5521 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":40.354130822,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":41.013549274,"data":"[NbConvertApp] Writing 294212 bytes to __results__.html\n"}
+]

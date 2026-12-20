@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 560" width="1360" height="560" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 z" fill="#2b6cb0"/>
+    </marker>
+    <marker id="arrO" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 z" fill="#b7791f"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1360" height="560" fill="#ffffff"/>
+
+  <text x="680" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a202c">Magnonic Wave-Computing Chip (AFM core) — Concept Block Diagram</text>
+  <text x="680" y="58" text-anchor="middle" font-size="12" fill="#4a5568">AFM wave-domain computing (THz) with reflective optical readout — no magnon→electron conversion inside the chip</text>
+
+  <!-- Block A: input -->
+  <rect x="40" y="230" width="200" height="110" rx="8" fill="#eef4ff" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="140" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#2b6cb0">INPUT</text>
+  <text x="140" y="280" text-anchor="middle" font-size="11" fill="#2d3748">electrical signal</text>
+  <text x="140" y="300" text-anchor="middle" font-size="11" fill="#2d3748">→ THz spin-wave launcher</text>
+  <text x="140" y="322" text-anchor="middle" font-size="9" font-style="italic" fill="#718096">(single e⁻→magnon point)</text>
+
+  <!-- arrow A to B -->
+  <line x1="240" y1="285" x2="318" y2="285" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Block B: AFM interaction space -->
+  <rect x="320" y="120" width="440" height="330" rx="8" fill="#f0fbf4" stroke="#2e7d32" stroke-width="2"/>
+  <text x="540" y="148" text-anchor="middle" font-size="14" font-weight="bold" fill="#2e7d32">AFM INTERACTION SPACE</text>
+  <text x="540" y="170" text-anchor="middle" font-size="11" fill="#2d3748">antiferromagnetic film — THz waves split &amp; interfere; no stray fields</text>
+
+  <!-- spin wave squiggle -->
+  <path d="M340,212 q15,-16 30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0 t30,0" fill="none" stroke="#2e7d32" stroke-width="2"/>
+  <text x="540" y="200" text-anchor="middle" font-size="10" fill="#2e7d32">THz spin waves (magnons)</text>
+
+  <!-- logic boxes -->
+  <rect x="340" y="300" width="120" height="64" rx="6" fill="#ffffff" stroke="#2e7d32"/>
+  <text x="400" y="337" text-anchor="middle" font-size="11" fill="#2d3748">propagate</text>
+  <line x1="462" y1="332" x2="473" y2="332" stroke="#2e7d32" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="475" y="300" width="120" height="64" rx="6" fill="#ffffff" stroke="#2e7d32"/>
+  <text x="535" y="337" text-anchor="middle" font-size="11" fill="#2d3748">split</text>
+  <line x1="597" y1="332" x2="608" y2="332" stroke="#2e7d32" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="610" y="300" width="120" height="64" rx="6" fill="#ffffff" stroke="#2e7d32"/>
+  <text x="670" y="337" text-anchor="middle" font-size="11" fill="#2d3748">interfere</text>
+  <text x="540" y="392" text-anchor="middle" font-size="10" font-style="italic" fill="#718096">constructive / destructive interference performs the computation</text>
+
+  <!-- arrow B to C -->
+  <line x1="760" y1="285" x2="828" y2="285" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="794" y="275" text-anchor="middle" font-size="10" fill="#2b6cb0">magnons</text>
+
+  <!-- Block C: reflective optical readout -->
+  <rect x="830" y="120" width="360" height="330" rx="8" fill="#fff7e6" stroke="#d69e2e" stroke-width="2"/>
+  <text x="1010" y="148" text-anchor="middle" font-size="14" font-weight="bold" fill="#b7791f">REFLECTIVE PATCH READOUT</text>
+  <text x="1010" y="170" text-anchor="middle" font-size="11" fill="#2d3748">optical (Néel vector / Kerr) — no e⁻ conversion</text>
+
+  <!-- probe light in -->
+  <line x1="880" y1="92" x2="880" y2="200" stroke="#b7791f" stroke-width="2" marker-end="url(#arrO)"/>
+  <text x="880" y="84" text-anchor="middle" font-size="10" fill="#b7791f">probe light in</text>
+
+  <!-- camera -->
+  <rect x="1050" y="185" width="120" height="46" rx="6" fill="#ffffff" stroke="#4a5568"/>
+  <text x="1110" y="204" text-anchor="middle" font-size="10" fill="#2d3748">camera /</text>
+  <text x="1110" y="219" text-anchor="middle" font-size="10" fill="#2d3748">photodiodes</text>
+
+  <!-- magnons arriving inside C -->
+  <line x1="840" y1="285" x2="1150" y2="285" stroke="#2b6cb0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="995" y="278" text-anchor="middle" font-size="10" fill="#2b6cb0">magnons arrive</text>
+
+  <!-- reflected arrow from patches to camera -->
+  <line x1="1000" y1="316" x2="1095" y2="234" stroke="#b7791f" stroke-width="2" marker-end="url(#arrO)"/>
+  <text x="1075" y="285" text-anchor="middle" font-size="10" fill="#b7791f" transform="rotate(-38 1075 285)">reflected (optical)</text>
+
+  <!-- patches -->
+  <rect x="860" y="320" width="80" height="56" rx="6" fill="#ffffff" stroke="#d69e2e" stroke-width="2"/>
+  <text x="900" y="345" text-anchor="middle" font-size="11" font-weight="bold" fill="#2d3748">P1</text>
+  <text x="900" y="365" text-anchor="middle" font-size="10" fill="#718096">v1</text>
+  <rect x="960" y="320" width="80" height="56" rx="6" fill="#ffffff" stroke="#d69e2e" stroke-width="2"/>
+  <text x="1000" y="345" text-anchor="middle" font-size="11" font-weight="bold" fill="#2d3748">P2</text>
+  <text x="1000" y="365" text-anchor="middle" font-size="10" fill="#718096">v2</text>
+  <rect x="1060" y="320" width="80" height="56" rx="6" fill="#ffffff" stroke="#d69e2e" stroke-width="2"/>
+  <text x="1100" y="345" text-anchor="middle" font-size="11" font-weight="bold" fill="#2d3748">P3</text>
+  <text x="1100" y="365" text-anchor="middle" font-size="10" fill="#718096">v3</text>
+  <text x="1000" y="404" text-anchor="middle" font-size="10" font-style="italic" fill="#718096">each patch = one value from the local wave</text>
+
+  <!-- arrow C to D -->
+  <line x1="1190" y1="285" x2="1238" y2="285" stroke="#2b6cb0" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Block D: output -->
+  <rect x="1240" y="230" width="110" height="110" rx="8" fill="#f0fbf4" stroke="#2e7d32" stroke-width="2"/>
+  <text x="1295" y="262" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e7d32">OUTPUT</text>
+  <text x="1295" y="284" text-anchor="middle" font-size="10" fill="#2d3748">[v1, v2,</text>
+  <text x="1295" y="300" text-anchor="middle" font-size="10" fill="#2d3748">v3, …]</text>
+  <text x="1295" y="324" text-anchor="middle" font-size="9" font-style="italic" fill="#718096">machine-readable</text>
+
+  <!-- domain bracket under B and C -->
+  <line x1="320" y1="470" x2="1190" y2="470" stroke="#2b6cb0" stroke-width="1.5"/>
+  <line x1="320" y1="470" x2="320" y2="480" stroke="#2b6cb0" stroke-width="1.5"/>
+  <line x1="1190" y1="470" x2="1190" y2="480" stroke="#2b6cb0" stroke-width="1.5"/>
+  <line x1="755" y1="470" x2="755" y2="480" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="755" y="500" text-anchor="middle" font-size="12" font-style="italic" fill="#2b6cb0">wave domain — no magnon→electron conversion inside the chip</text>
+</svg>
