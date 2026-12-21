@@ -34,6 +34,7 @@ Qian Song (UC Berkeley postdoc, magnon-transistor experimentalist) replied to ou
 - **SNR = 10 ceiling (balanced): 5.3 GHz.** SNR = 1 ceiling: ~534 GHz.
 - **To reach SNR = 10 at 1 THz** would need either ~29% contrast (vs 2.1%) or ~190 mW probe power (vs 1 mW) — i.e. resonant/plasmonic/cavity enhancement, or massive averaging (SNR grows as √N). Also, no 1 THz photodiode exists: the THz points are a scaling argument, not hardware.
 - **Verdict:** Qian is right at THz rates. With 2% contrast, direct optical readout is realistic at **GHz** rates (streaming) and below; THz operation must be a **second-stage goal** (enhancement) or use **quasi-static/snapshot readout** (integration time trades against bandwidth). Note: the 617 in §1.3 is from the analytical 1.7% estimate (`kerr_estimate.py`); this table uses the 2.08% thin-film calc — same model class, ~15% difference.
+- **External confirmation (Qian Song, 2026-12-21):** "GHz is around the ceiling. I would try Lock-in or oscilloscope." → Adopt lock-in / boxcar averaging on a held interference pattern for the first measurement; streaming THz remains out of scope.
 
 ## Kaggle kernels (your GPU account danielvking)
 | slug | status | output |
