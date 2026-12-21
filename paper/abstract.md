@@ -1,6 +1,6 @@
 # Wave-Domain Computing with Reflective Optical Readout: an Antiferromagnetic Magnonic Chip
 
-**One-page abstract — for lab outreach / student competitions (2026-12-05)**
+**One-page abstract — for lab outreach / student competitions (2026-12-05; revised 2026-12-21 with readout bandwidth analysis)**
 Author: Daniel Osinor Momoh — high-school student researcher · Abuja, FCT, Nigeria · danielosinor123@gmail.com
 Seeking: university lab collaboration · REU/SURF · competition entry
 
