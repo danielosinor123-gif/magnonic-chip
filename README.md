@@ -20,12 +20,34 @@ not a claim of a working chip.
 |---|---|
 | Spin-wave interference → readable patches | 8 patches read **distinct signed values** (Kaggle 192×32 run: `+0.717, +0.094, −0.206, +0.085, +1.000, −0.107, +0.831, −0.466`) |
 | Optical readout contrast | `dR/R ≈ 2.1 × 10⁻²` (~2%) between `m_z = +1` and `−1`, thin-film Kerr transfer-matrix calculation |
-| Photodiode SNR (FM reader patch) | `≈ 617` at 1 mW, 633 nm, 1 MHz bandwidth |
+| Photodiode SNR (FM reader patch) | `≈ 730` at 1 mW, 633 nm, 1 MHz bandwidth (balanced detection, shot-noise limited) |
+| Readout bandwidth | `SNR = 10` up to `≈ 5.3 GHz`; `≈ 23` at 1 GHz, `≈ 7` at 10 GHz, `< 1` at 1 THz |
 | Pure AFM Néel-vector readout | `SNR ≈ 7` → ~87× weaker; kept as the v2 target |
 
 | Mask layout v2 | Spin-wave simulation |
 |---|---|
 | ![layout](docs/layout.png) | ![simulation](docs/spinwave.png) |
+
+## Readout bandwidth
+
+A 2% magneto-optical contrast is easy to detect slowly, but readout speed is the
+real constraint. The noise model (shot + transimpedance thermal + laser RIN)
+gives:
+
+| Bandwidth | SNR (balanced) | SNR (unbalanced) |
+|---|---|---|
+| 1 MHz | 731 | 200 |
+| 1 GHz | 23.1 | 6.3 |
+| 10 GHz | 7.3 | 2.0 |
+| 100 GHz | 2.3 | 0.6 |
+| 1 THz | 0.7 | 0.2 |
+
+![SNR vs bandwidth](docs/snr_vs_bandwidth.png)
+
+So a **GHz-rate optical readout** is the realistic first demonstration;
+THz-rate streaming would need ~29% contrast, ~190 mW of probe power, resonant
+enhancement, or long averaging. This is documented as a scope limit, not hidden.
+Reproduce with `python sim/optical/snr_bandwidth.py`.
 
 ## How it works
 
@@ -50,7 +72,7 @@ design-doc.md          architecture, material choices, readout options
 block-diagram.svg      system block diagram
 layout/                GDSII + SVG mask layouts, DRC report, generator script
 sim/spinwave/          2D LLG micromagnetic solver + Kaggle GPU kernel
-sim/optical/           thin-film Kerr transfer-matrix + link-budget estimates
+sim/optical/           thin-film Kerr transfer-matrix, link budget, SNR vs bandwidth
 sim/RESULTS.md         Phase 1 gate results and honest limitations
 paper/abstract.md      one-page abstract with the measured numbers
 refs/literature.md     source papers this design builds on
@@ -71,7 +93,10 @@ python sim/optical/kerr_estimate.py
 # 3) thin-film Kerr contrast between m_z = +1 and -1
 python sim/optical/patch_readout.py
 
-# 4) regenerate the mask layout
+# 4) SNR vs readout bandwidth (shot + thermal + RIN noise)
+python sim/optical/snr_bandwidth.py
+
+# 5) regenerate the mask layout
 python layout/make_layout.py
 ```
 
@@ -85,12 +110,18 @@ otherwise NumPy. Same push-to-run setup is available as a Kaggle kernel
 - Antiphase excitation produces a standing spin-wave pattern with distinct,
   sign-alternating values at the readout patches.
 - A thin-film magneto-optical calculation gives ~2% reflectance contrast
-  between opposite magnetization states — far above the photodiode noise
-  floor (SNR ≫ 1).
+  between opposite magnetization states — well above the photodiode noise
+  floor at low bandwidth (SNR ≈ 730 at 1 MHz, ≈ 23 at 1 GHz).
+- The readout is bandwidth-limited: SNR = 10 only up to ≈ 5 GHz, and < 1 at
+  1 THz with bare 2% contrast. THz-rate readout is a research target, not a
+  demonstrated result.
 
 **Not proven yet:**
 - The LLG solver is 2D, single-layer and ferromagnet-like. A true
   antiferromagnet needs a two-sublattice LLG (upgrade path: mumax3).
+- THz-rate optical readout: requires resonant/plasmonic/cavity contrast
+  enhancement or averaging; no photodiode operates at 1 THz (the THz rows in
+  the bandwidth table are a scaling argument).
 - Optical numbers are analytical / thin-film estimates, not full 3D FDTD.
 - No device has been fabricated or measured.
 
@@ -100,7 +131,9 @@ These limitations are documented in [`sim/RESULTS.md`](sim/RESULTS.md).
 
 1. Two-sublattice AFM LLG (mumax3) to validate THz antiferromagnetic modes.
 2. 3D FDTD of the patch array (MEEP / commercial solver) for real contrast.
-3. Fabrication partner for a first waveguide + patch-array test structure.
+3. Contrast enhancement (resonant/plasmonic/cavity) to push SNR = 10 from
+   GHz toward THz rates — or snapshot/lock-in readout with long integration.
+4. Fabrication partner for a first waveguide + patch-array test structure.
 
 ## References
 

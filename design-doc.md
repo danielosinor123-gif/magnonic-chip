@@ -85,6 +85,7 @@ Prior art pays to convert the **whole** wave into a **strong electron** signal a
 - Plain Kerr is weak on a pure AFM (M≈0) → must read the **Néel vector** optically, or use an FM reader patch. This is the main physics nuance.
 - **Input** transduction into an AFM is harder (THz / spin-orbit torque) — still one converter, at the input only.
 - Néel-vector optical signals are weaker than FM Kerr → SNR is a real design parameter.
+- **Readout bandwidth (quantified 2026-12-21):** with dR/R ≈ 2.1% and 1 mW, SNR ≈ 730 at 1 MHz but only ≈ 23 at 1 GHz, ≈ 7 at 10 GHz, and < 1 at 1 THz; SNR = 10 holds to ≈ 5 GHz. A THz-rate *streaming* optical readout therefore needs resonant/plasmonic/cavity enhancement (~29% contrast or ~190 mW at 1 THz) — or snapshot/lock-in averaging with integration time ≫ 1/bandwidth. The realistic first demonstration is **GHz optical readout**; THz readout is the second-stage goal. Script: `sim/optical/snr_bandwidth.py`.
 - Material choice (NiO vs FeRh vs Cr₂O₃), patch count/size, and THz excitation scheme are open.
 - Camera snapshot = one-shot pattern result; streaming needs per-patch photodiodes.
 

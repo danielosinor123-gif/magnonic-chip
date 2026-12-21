@@ -14,6 +14,27 @@
 - Thin-film Kerr transfer-matrix calc (`optical/patch_readout.py`, pure numpy, runs anywhere): circular reflectance contrast **dR/R = ±1.04e-2** for m_z=±1 → **readout contrast between m_z=+1 and −1 = 2.08e-2 (~2%)**, sign-flipping with magnetization. Consistent with the analytical ΔI/I≈1.7e-2. (MEEP FDTD was attempted on Kaggle but its PyPI wheel didn't build on Python 3.13; replaced by this dependency-free calc.)
 - Conclusion: a reflected optical probe **clearly encodes** each patch's magnetic state → readout is measurable.
 
+## 1.4 Readout bandwidth — external critique, quantified (2026-12-21) ✅
+
+Qian Song (UC Berkeley postdoc, magnon-transistor experimentalist) replied to our outreach with the practical objection: their all-electrical device outputs only **~1 µV**, and "a similar issue may occur in your optical device relying on 2% Kerr Rotation." This section answers him with numbers.
+
+- Script: `optical/snr_bandwidth.py` → `optical/snr_vs_bandwidth.png`.
+- Noise model: shot noise `sqrt(2 e I_dc B)` + TIA thermal noise `sqrt(4 k T B / R_f)` + laser RIN (`−140 dBc/Hz`, unbalanced only; balanced detection cancels it).
+- Parameters: 1 mW probe @ 633 nm, 0.4 A/W photodiode, contrast **2.08×10⁻²** (thin-film Kerr calc), R_f = 10 kΩ, 300 K.
+- Signal = 8.3 µA; shot ASD = 11.3 pA/√Hz; thermal = 1.3 pA/√Hz; RIN = 40 pA/√Hz.
+
+| Bandwidth | SNR (balanced) | SNR (unbalanced) |
+|---|---|---|
+| 1 MHz | 731 | 200 |
+| 1 GHz | 23.1 | 6.3 |
+| 10 GHz | 7.3 | 2.0 |
+| 100 GHz | 2.3 | 0.6 |
+| 1 THz | 0.7 | 0.2 |
+
+- **SNR = 10 ceiling (balanced): 5.3 GHz.** SNR = 1 ceiling: ~534 GHz.
+- **To reach SNR = 10 at 1 THz** would need either ~29% contrast (vs 2.1%) or ~190 mW probe power (vs 1 mW) — i.e. resonant/plasmonic/cavity enhancement, or massive averaging (SNR grows as √N). Also, no 1 THz photodiode exists: the THz points are a scaling argument, not hardware.
+- **Verdict:** Qian is right at THz rates. With 2% contrast, direct optical readout is realistic at **GHz** rates (streaming) and below; THz operation must be a **second-stage goal** (enhancement) or use **quasi-static/snapshot readout** (integration time trades against bandwidth). Note: the 617 in §1.3 is from the analytical 1.7% estimate (`kerr_estimate.py`); this table uses the 2.08% thin-film calc — same model class, ~15% difference.
+
 ## Kaggle kernels (your GPU account danielvking)
 | slug | status | output |
 |---|---|---|
