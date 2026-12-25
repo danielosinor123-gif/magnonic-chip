@@ -74,6 +74,7 @@ layout/                GDSII + SVG mask layouts, DRC report, generator script
 sim/spinwave/          2D LLG micromagnetic solver + Kaggle GPU kernel
 sim/optical/           thin-film Kerr transfer-matrix, link budget, SNR vs bandwidth
 sim/RESULTS.md         Phase 1 gate results and honest limitations
+experiment/            first tabletop measurement plan (lock-in / scope readout)
 paper/abstract.md      one-page abstract with the measured numbers
 refs/literature.md     source papers this design builds on
 docs/                  figures used in this README
